@@ -1,1 +1,2 @@
 * error diagnostic paths https://github.com/stevearc/overseer.nvim/pull/546
+* panic error pattern https://github.com/stevearc/overseer.nvim/pull/547
