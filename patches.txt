@@ -1,0 +1,1 @@
+* error diagnostic paths https://github.com/stevearc/overseer.nvim/pull/546
